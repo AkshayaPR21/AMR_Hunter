@@ -1,0 +1,45 @@
+
+.venv/
+__pycache__/
+logs/
+data/*.db
+data/blastdb/
+data/uploads/
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environments
+venv/
+.env/
+.venv/
+
+# Secrets
+.env
+*.pem
+*.key
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Large bioinformatics files
+*.fasta
+*.fastq
+*.fastq.gz
+*.fna
+*.faa
+*.sam
+*.bam
+*.bai
+
+# Results and temporary files
+results/
+cache/
+*.log
+
+# IDE
+.vscode/
+.idea/
